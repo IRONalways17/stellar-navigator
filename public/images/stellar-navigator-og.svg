@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0e27" />
+      <stop offset="45%" stop-color="#243a6b" />
+      <stop offset="100%" stop-color="#090b23" />
+    </linearGradient>
+    <radialGradient id="nebula" cx="30%" cy="35%" r="60%">
+      <stop offset="0%" stop-color="#00d4ff" stop-opacity="0.9" />
+      <stop offset="35%" stop-color="#b537f2" stop-opacity="0.6" />
+      <stop offset="85%" stop-color="#ff006e" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#0a0e27" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#g)" />
+  <circle cx="260" cy="210" r="380" fill="url(#nebula)" />
+  <text x="50%" y="45%" text-anchor="middle" fill="#f0f4f8" font-size="72" font-family="'Orbitron', sans-serif" letter-spacing="12">STELLAR</text>
+  <text x="50%" y="60%" text-anchor="middle" fill="#00d4ff" font-size="66" font-family="'Orbitron', sans-serif" letter-spacing="18">NAVIGATOR</text>
+  <text x="50%" y="72%" text-anchor="middle" fill="#ffd700" font-size="24" font-family="'Space Grotesk', sans-serif" letter-spacing="8">AI-POWERED SPACE WEATHER INTELLIGENCE</text>
+</svg>

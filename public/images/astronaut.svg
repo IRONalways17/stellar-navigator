@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 320">
+  <defs>
+    <linearGradient id="helmet" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00d4ff" />
+      <stop offset="70%" stop-color="#b537f2" />
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="#f0f4f8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="60" y="50" width="120" height="130" rx="50" ry="50" />
+    <ellipse cx="120" cy="110" rx="56" ry="50" fill="url(#helmet)" opacity="0.8" />
+    <path d="M90 200c-30 10-45 30-46 54" />
+    <path d="M150 200c30 10 45 30 46 54" />
+    <path d="M80 190h80l20 80-40 20-20-48-20 48-40-20z" fill="#0f1736" opacity="0.85" />
+    <circle cx="150" cy="118" r="6" fill="#ffd700" />
+    <circle cx="100" cy="118" r="6" fill="#ffd700" />
+  </g>
+  <path d="M68 270c-16 0-28 12-28 24 0 20 40 22 80 22s80-2 80-22c0-12-12-24-28-24" stroke="#b537f2" stroke-width="6" stroke-linecap="round" fill="none" />
+</svg>
