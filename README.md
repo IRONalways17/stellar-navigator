@@ -11,7 +11,7 @@ A stunning, interactive Next.js 14 application built for the NASA Space Apps Cha
 - **🎨 Cosmic Design**: Custom Tailwind animations with aurora and nebula effects
 - **⚡ Performance Optimized**: SSR/SSG with hydration-safe rendering
 
-## 🛸 Tech Stack
+## 🛸 Tech Stack Work
 
 - **Framework**: Next.js 14 (App Router)
 - **Language**: TypeScript
